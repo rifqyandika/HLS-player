@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: drive-hls-api
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    autoDeploy: true
+    disk:
+      name: hls-storage
+      mountPath: /opt/render/project/storage
+      sizeGB: 2
